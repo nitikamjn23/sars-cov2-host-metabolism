@@ -13,6 +13,7 @@ Public RNA-seq raw counts from GEO [GSE147507](https://www.ncbi.nlm.nih.gov/geo/
 
 ## Results
 <img src="volcano_pub.png" alt="Volcano plot" width="600">
+![Short description of the image](filename.png)
 
 **Differential gene expression in SARS-CoV-2-infected NHBE cells.** Coloured points have adjusted *P* < 0.05 and |log2 fold change| > 1 (95 up, 16 down). Wald test with Benjamini-Hochberg correction, n = 3 per group.
 
