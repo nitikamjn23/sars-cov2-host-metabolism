@@ -37,7 +37,6 @@ Install the packages:
 ```bash
 pip install "pandas<3" numpy matplotlib "pydeseq2>=0.5,<0.6" gseapy
 ```
-![Volcano plot](volcano_pub.png)
 
 Download `GSE147507_RawReadCounts_Human.tsv.gz` from the GEO page into this folder, then run:
 
